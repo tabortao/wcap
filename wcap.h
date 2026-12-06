@@ -15,12 +15,12 @@
 #include <stdatomic.h>
 
 #define WCAP_TITLE L"wcap"
-#define WCAP_URL   L"https://github.com/mmozeiko/wcap"
+#define WCAP_URL   L"https://github.com/tabortao/wcap"
 
 #if defined(WCAP_GIT_INFO)
-#	define WCAP_CONFIG_TITLE "wcap, " __DATE__ " [" WCAP_GIT_INFO "]"
+#	define WCAP_CONFIG_TITLE "wcap 设置, " __DATE__ " [" WCAP_GIT_INFO "]"
 #else
-#	define WCAP_CONFIG_TITLE "wcap, " __DATE__
+#	define WCAP_CONFIG_TITLE "wcap 设置, " __DATE__
 #endif
 
 #ifdef _DEBUG

@@ -4,5 +4,6 @@
 *.pdb
 *.lib
 *.exp
-shaders
+build/
+/.workbuddy/
 

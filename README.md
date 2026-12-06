@@ -1,6 +1,8 @@
 wcap
 ====
 
+> [简体中文](README.zh-CN.md)
+
 Simple and efficient screen recording utility for Windows.
 
 Get latest binary here: [wcap-x64.exe][] or [wcap-arm64.exe][]
@@ -87,7 +89,7 @@ different dither methods.
 Building
 ========
 
-To build the binary from source code, have [Visual Studio][VS] installed, and simply run `build.cmd`.
+To build the binary from source code, have [Visual Studio][VS] installed, and simply run `build.cmd`. Build outputs are written to the `build\` directory (for example `build\wcap-x64.exe`).
 
 License
 =======
